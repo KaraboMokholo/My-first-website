@@ -1,0 +1,54 @@
+body{
+    background-color: black;
+    color: whitesmoke;
+    font-size: 22px;
+
+}
+
+ul li a{
+    text-decoration: underline;
+    color: whitesmoke;
+}
+
+table{
+    border: 2px solid whitesmoke;
+    border-collapse: collapse;
+    width: 80%;
+    margin: 20px 20px;
+}
+
+tr, th, td{
+    border: 2px solid whitesmoke;
+    padding: 20px;
+    text-align: center;
+}
+
+th{
+    background-color: aqua;
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+tfoot{
+    background-color: blue;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 800;
+}
+
+.extra{
+    background-color: antiquewhite;
+    color: rgb(24, 21, 21);
+}
+
+form{
+    justify-content: space-between;
+}
+
+input{
+    width: 40%;
+    height:30px;
+    padding: 10px;
+    display: block;
+    margin-bottom: 15px;
+
+}
